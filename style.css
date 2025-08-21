@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background: url("https://ik.imagekit.io/4z8covd09/Fullstack/todolistbg.png?updatedAt=1700761069523") no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Container styling */
+.container {
+  max-width: 600px;
+  background: rgba(0, 0, 0, 0.5); /* transparent overlay */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Title */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* Task */
+.task {
+  font-size: 1.5rem;
+  margin: 15px 0 10px;
+  font-weight: bold;
+}
+
+/* Description */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: darkorange;
+}
+
+/* Skip text */
+.skip {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
