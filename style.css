@@ -1,13 +1,6 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/chatbg.png")
-  background-size: cover;
-  background-position: center;
-}
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
   background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/chatbg.png");
   background-size: cover;
   background-position: center;
@@ -51,47 +44,6 @@ body {
 }
 
 .link a {
-  color: #ffffff;
-  text-decoration: underline;
-}
-.chat-container {
-  width: 100%;
-  max-width: 400px;
-  margin: 0 auto;
-  padding: 20px;
-}
-
-.chat-heading {
-  text-align: center;
-  background-color: #323f4b;
-  color: white;
-  padding: 10px;
-  border-radius: 6px;
-  margin-bottom: 15px;
-}
-
-.message {
-  padding: 10px;
-  border-radius: 8px;
-  margin: 8px 0;
-  max-width: 80%;
-  color: white;
-  font-size: 14px;
-}
-
-.sent {
-  background-color: #47a3f3;
-  align-self: flex-end;
-  margin-left: auto;
-}
-
-.received {
-  background-color: #52606d;
-  align-self: flex-start;
-  margin-right: auto;
-}
-
-.link {
   color: #ffffff;
   text-decoration: underline;
 }
